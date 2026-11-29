@@ -16,9 +16,9 @@
     }
 
     blur {
-        passes 3 // 2        // more passes = stronger blur (default: 3)
+        passes 4 // 2        // more passes = stronger blur (default: 3)
         offset 3.0      // sample distance per pass (default: 3.0)
-        noise 0.02 // 0.03      // grain overlay (default: 0.02)
+        noise 0.0 // 0.03      // grain overlay (default: 0.02)
         saturation 1.5 // 1.0  // color saturation boost (default: 1.5)
     }
 
