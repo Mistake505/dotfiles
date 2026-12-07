@@ -92,10 +92,10 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
         radius = 0.0
 
     [bar.default]
+    background_opacity = 0.79999998211860657
     border = "primary"
-    border_width = 1.0
-    capsule = true
-    capsule_border = "outline_variant"
+    border_width = 0.0
+    capsule_opacity = 0.79999998211860657
     capsule_radius = 0
     center = [ "cat_8", "group:g2", "eyecare-widget", "bar" ]
     enabled = true
@@ -311,13 +311,16 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
         widget_spacing = 6
 
     [bar.sysmon_stats]
+    background_opacity = 0.79999998211860657
     border = "primary"
     border_width = 1.0
     capsule = true
     capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
     capsule_radius = 0
+    center = [ "cat_10", "cpu", "sysmon", "ram", "temp", "group:g2" ]
     end = []
-    margin_ends = "17%"
+    position = "right"
     radius = 0
     reserve_space = false
     scale = 1.2500000111758709
@@ -336,6 +339,19 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
         id = "g1"
         members = [ "network_rx", "network_tx" ]
         opacity = 0.80000001192092896
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.sysmon_stats.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "network_rx", "network_rx" ]
+        opacity = 0.79999995231628418
         padding = 6.0
         radius = 0.0
 
@@ -372,10 +388,13 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
 sidebar = "full"
 sidebar_section = "none"
 
+    [control_center.media]
+    show_visualizer = false
+
 [dock]
+background_opacity = 0.79999998211860657
 border = "primary"
 border_width = 1.0
-enabled = true
 launcher_custom_image = "/home/ckjos/nixos-artwork/logo/nix-snowflake-white.svg"
 launcher_custom_image_colorize = true
 launcher_position = "start"
@@ -449,7 +468,15 @@ browser_placement = "floating"
 download_dir = "/home/ckjos/Pictures/Wallpapers/wallhaven/Abstract"
 
 [plugins]
-enabled = [ "dotnetrob/cat", "ezequiel/mango_layouts", "apex077/eyecare", "noctalia/timer", "noctalia/wallhaven" ]
+auto_update = "all"
+enabled = [
+    "dotnetrob/cat",
+    "ezequiel/mango_layouts",
+    "apex077/eyecare",
+    "noctalia/timer",
+    "ishan0121/wallpaper-deck",
+    "ashmitw/wallpaper-station"
+]
 
 [shell]
 corner_radius_scale = 0.0
@@ -460,8 +487,8 @@ polkit_agent = true
 popup_shadows = false
 
     [shell.launcher]
+    app_grid = true
     show_app_actions = true
-    sort_by_usage = false
     width = 720
 
         [shell.launcher.providers.panels]
@@ -485,6 +512,7 @@ popup_shadows = false
     open_near_click_session = true
     session_placement = "floating"
     shadow = false
+    transparency_mode = "soft"
     wallpaper_placement = "floating"
 
     [shell.screenshot]
@@ -499,8 +527,8 @@ popup_shadows = false
     grid = true
 
 [theme]
-builtin = "Rosé Pine"
-community_palette = "Rose Pine Alt"
+builtin = "Dracula"
+community_palette = "Rose Pine Moon Alt"
 custom_palette = "custom"
 mode = "dark"
 source = "community"
@@ -522,19 +550,38 @@ wallpaper_scheme = "faithful"
         "sway",
         "umbriel"
     ]
+    community_ids = [
+        "pywalfox",
+        "discord",
+        "blender",
+        "gimp",
+        "lazyvim",
+        "zed",
+        "prismlauncher",
+        "obs",
+        "bat",
+        "eza",
+        "fzf",
+        "lazygit",
+        "tmux",
+        "yazi"
+    ]
 
         [theme.templates.user.luciole]
         input_path = "~/.config/noctalia/templates/luciole.toml"
         output_path = "~/.config/luciole/colors.toml"
 
-[wallpaper.default]
-path = "/home/ckjos/Pictures/Wallpapers/wallhaven/Themed/Rose_Pine/Normal/pine-tree_rose-pine.png"
+[wallpaper]
+fill_mode = "fit"
 
-[wallpaper.last]
-path = "/home/ckjos/Pictures/Wallpapers/wallhaven/Themed/Rose_Pine/Normal/pine-tree_rose-pine.png"
+    [wallpaper.default]
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-7jgyre.jpg"
 
-[wallpaper.monitors.HDMI-A-1]
-path = "/home/ckjos/Pictures/Wallpapers/wallhaven/Themed/Rose_Pine/Normal/pine-tree_rose-pine.png"
+    [wallpaper.last]
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-7jgyre.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-7jgyre.jpg"
 
 [widget.active_window]
 display = "icon_only"
@@ -561,6 +608,9 @@ type = "ezequiel/mango_layouts:btn"
 
 [widget.cat]
 cat_color = "on_primary_container"
+type = "dotnetrob/cat:cat"
+
+[widget.cat_10]
 type = "dotnetrob/cat:cat"
 
 [widget.cat_2]
@@ -618,6 +668,7 @@ font_scale = 1.02
 scale = 1.05
 
 [widget.eyecare-widget]
+enabled = false
 type = "apex077/eyecare:eyecare-widget"
 
 [widget.eyecare_widget_2]
@@ -659,7 +710,6 @@ scale = 0.90000000000000013
 custom_image = "/home/ckjos/Downloads/nvidia-svgrepo-com.svg"
 custom_image_colorize = true
 custom_label = "GPU"
-stat = "gpu_usage"
 visualization = "gauge"
 
 [widget.taskbar]

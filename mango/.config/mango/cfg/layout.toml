@@ -7,7 +7,7 @@
 
 [[rule.tag_rule]]
 id = "*"
-layout_name = "dwindle"
+layout_name = "fair"
 
 # Scrolling layout settings
 

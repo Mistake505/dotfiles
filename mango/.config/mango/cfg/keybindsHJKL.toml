@@ -75,9 +75,9 @@
 "SUPER+f"       = "togglemaximizescreen"
 "SUPER+SHIFT+f" = "togglefullscreen"
 # "SUPER+ALT+f"   = "togglefakefullscreen"
-"SUPER+i"       = "minimized"
+"SUPER+x"       = "minimized"
 "SUPER+o"       = "toggleoverlay"
-"SUPER+SHIFT+i" = "restore_minimized"
+"SUPER+SHIFT+x" = "restore_minimized"
 "SUPER+z"       = "toggle_scratchpad"
 
 "ALT+Tab"       = "overcircle, next"
