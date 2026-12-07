@@ -4,8 +4,8 @@
 [bind.default]
 # Your favorite applications.
 "SUPER+Return" = "spawn, kitty"
-"SUPER+e"      = "spawn, luciole"
-"SUPER+b"      = "spawn, librewolf"
+"SUPER+E"      = "spawn, luciole"
+"SUPER+B"      = "spawn, librewolf"
 
 # Please choose the text editor of your choice.
 # "SUPER+x" = "spawn, zed"
@@ -18,8 +18,8 @@
 # "SUPER+SHIFT+s" = "spawn, noctalia msg settings-toggle"
 # "SUPER+w"       = "spawn, noctalia msg panel-toggle wallpaper"
 # "SUPER+SHIFT+w" = "spawn, noctalia msg panel-toggle noctalia/wallhaven:browser"
-"SUPER+v"       = "spawn, noctalia msg panel-toggle clipboard"
-"SUPER+SHIFT+q" = "spawn, noctalia msg panel-toggle session"
+"SUPER+V"       = "spawn, noctalia msg panel-toggle clipboard"
+"SUPER+SHIFT+Q" = "spawn, noctalia msg panel-toggle session"
 "SUPER+SHIFT+E" = "spawn, noctalia msg panel-toggle launcher /emo"
 
 # Keybinds Cheatsheet

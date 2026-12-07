@@ -36,6 +36,17 @@ hl.bind(mainMod .. " + SHIFT + J",     hl.dsp.window.move({ direction = "d" }))
 hl.bind(mainMod .. " + SHIFT + K",     hl.dsp.window.move({ direction = "u" }))
 hl.bind(mainMod .. " + SHIFT + L",     hl.dsp.window.move({ direction = "r" }))
 
+
+hl.bind(mainMod .. " + CTRL + Left",          hl.dsp.focus({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + Right",         hl.dsp.focus({ workspace = "m+1" }))
+hl.bind(mainMod .. " + CTRL + H",             hl.dsp.focus({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + L",             hl.dsp.focus({ workspace = "m+1" }))
+
+hl.bind(mainMod .. " + CTRL + SHIFT + Left",  hl.dsp.window.move({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + Right", hl.dsp.window.move({ workspace = "m+1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + H",     hl.dsp.window.move({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + L",     hl.dsp.window.move({ workspace = "m+1" }))
+
 -- Mouse Scroll Wheel Left & Right
 hl.bind(mainMod .. " + mouse_left",                 hl.dsp.focus({ direction = "left"}))
 hl.bind(mainMod .. " + mouse_right",                hl.dsp.focus({ direction = "right"}))

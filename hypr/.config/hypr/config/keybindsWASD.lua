@@ -36,6 +36,16 @@ hl.bind(mainMod .. " + SHIFT + A",                  hl.dsp.window.move({ directi
 hl.bind(mainMod .. " + SHIFT + S",                  hl.dsp.window.move({ direction = "d" }))
 hl.bind(mainMod .. " + SHIFT + D",                  hl.dsp.window.move({ direction = "r" }))
 
+hl.bind(mainMod .. " + CTRL + Left",          hl.dsp.focus({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + Right",         hl.dsp.focus({ workspace = "m+1" }))
+hl.bind(mainMod .. " + CTRL + A",             hl.dsp.focus({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + D",             hl.dsp.focus({ workspace = "m+1" }))
+
+hl.bind(mainMod .. " + CTRL + SHIFT + Left",  hl.dsp.window.move({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + Right", hl.dsp.window.move({ workspace = "m+1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + A",     hl.dsp.window.move({ workspace = "m-1" }))
+hl.bind(mainMod .. " + CTRL + SHIFT + D",     hl.dsp.window.move({ workspace = "m+1" }))
+
 -- Mouse Scroll Wheel Left & Right
 hl.bind(mainMod .. " + mouse_left",                 hl.dsp.focus({ direction = "left"}))
 hl.bind(mainMod .. " + mouse_right",                hl.dsp.focus({ direction = "right"}))
@@ -52,11 +62,6 @@ hl.bind(mainMod .. " + CTRL + mouse_right",         hl.dsp.focus({workspace = "m
 -- Window Switcher
 hl.bind("ALT + Tab",                                hl.dsp.exec_cmd(noctCall .. "window-switcher"))
 hl.bind(mainMod .. " + Tab",                        hl.dsp.exec_cmd(noctCall .. "window-switcher"))
-
-hl.bind(mainMod .. " + SHIFT + mouse_up",           hl.dsp.window.move({ monitor   = "-1" }))
-hl.bind(mainMod .. " + SHIFT + mouse_down",         hl.dsp.window.move({ monitor   = "+1" }))
-hl.bind(mainMod .. " + CONTROL + SHIFT + Right",    hl.dsp.window.move({ workspace = "m+1" }))
-hl.bind(mainMod .. " + CONTROL + SHIFT + Left",     hl.dsp.window.move({ workspace = "m-1" }))
 
 -- Move & Resize with mouse
 hl.bind(mainMod .. " + mouse:272",                  hl.dsp.window.drag())
@@ -138,8 +143,6 @@ for i = 1, NUM_WPM do
 end
 
 -- Move to adjacent workspaces and next empty on a given monitor
-hl.bind(mainMod .. " + CONTROL + Right", hl.dsp.focus({ workspace = "m+1" }))
-hl.bind(mainMod .. " + CONTROL + Left",  hl.dsp.focus({ workspace = "m-1" }))
 hl.bind(mainMod .. " + CONTROL + Down",  hl.dsp.focus({ workspace = "emptym" }))
 
 

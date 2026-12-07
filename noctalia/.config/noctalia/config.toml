@@ -5,6 +5,7 @@ enabled = true
 order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskbar", "sysmon_stats", "caelaeass", "windows" ]
 
     [bar.caelaeass]
+    background_opacity = 0.79999998211860657
     border = "primary"
     border_width = 1.0
     capsule = true
@@ -12,15 +13,14 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
     capsule_opacity = 0.79999998211860657
     capsule_radius = 0
     center = [ "active_window", "group:g3" ]
-    enabled = false
     end = [ "group:g5", "group:g2", "group:g4" ]
     margin_ends = 0
     position = "left"
     radius = 0
-    reserve_space = false
+    reserve_space = true
     scale = 1.2500000111758709
     shadow = false
-    smart_auto_hide = true
+    smart_auto_hide = false
     start = [ "launcher", "group:g1" ]
     thickness = 60
 
@@ -94,11 +94,12 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
     [bar.default]
     background_opacity = 0.79999998211860657
     border = "primary"
-    border_width = 0.0
+    border_width = 1.0
+    capsule = true
+    capsule_border = "outline_variant"
     capsule_opacity = 0.79999998211860657
     capsule_radius = 0
     center = [ "cat_8", "group:g2", "eyecare-widget", "bar" ]
-    enabled = true
     end = [ "media", "tray", "notifications", "group:g1", "session" ]
     margin_edge = 0
     margin_ends = 0
@@ -140,7 +141,6 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
     capsule_border = "outline_variant"
     capsule_radius = 0
     center = [ "cat_7", "cpu", "sysmon", "ram", "temp", "group:g4" ]
-    enabled = false
     end = [ "group:g3", "eyecare_widget_2", "bar_2", "tray", "notifications", "group:g1", "session" ]
     margin_edge = 0
     margin_ends = 0
@@ -202,13 +202,14 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
         radius = 0.0
 
     [bar.default_sysmon_taskbar]
+    background_opacity = 0.79999998211860657
     border = "primary"
     border_width = 1.0
     capsule = true
     capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
     capsule_radius = 0
     center = [ "cat_9", "cpu", "sysmon", "ram", "temp", "group:g4" ]
-    enabled = false
     end = [ "group:g3", "eyecare_widget_3", "bar_3", "tray", "notifications", "group:g1", "session" ]
     margin_edge = 0
     margin_ends = 0
@@ -270,12 +271,14 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
         radius = 0.0
 
     [bar.default_taskbar]
+    background_opacity = 0.79999998211860657
     border = "primary"
     border_width = 1.0
+    capsule = true
     capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
     capsule_radius = 0
     center = [ "cat_5", "group:g2", "eyecare_widget_4", "bar_4" ]
-    enabled = false
     end = [ "media", "tray", "notifications", "group:g1", "session" ]
     margin_edge = 0
     margin_ends = 0
@@ -320,6 +323,7 @@ order = [ "default", "default_sysmon", "default_sysmon_taskbar", "default_taskba
     capsule_radius = 0
     center = [ "cat_10", "cpu", "sysmon", "ram", "temp", "group:g2" ]
     end = []
+    margin_ends = "17%"
     position = "right"
     radius = 0
     reserve_space = false
@@ -405,6 +409,9 @@ shadow = false
 show_dots = true
 smart_auto_hide = true
 
+[hot_corners]
+enabled = true
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
@@ -487,7 +494,7 @@ polkit_agent = true
 popup_shadows = false
 
     [shell.launcher]
-    app_grid = true
+    app_grid = false
     show_app_actions = true
     width = 720
 
@@ -527,11 +534,11 @@ popup_shadows = false
     grid = true
 
 [theme]
-builtin = "Dracula"
-community_palette = "Rose Pine Moon Alt"
+builtin = "Catppuccin"
+community_palette = "Gruvbox Material Medium"
 custom_palette = "custom"
 mode = "dark"
-source = "community"
+source = "builtin"
 wallpaper_scheme = "faithful"
 
     [theme.templates]
@@ -572,16 +579,16 @@ wallpaper_scheme = "faithful"
         output_path = "~/.config/luciole/colors.toml"
 
 [wallpaper]
-fill_mode = "fit"
+fill_mode = "crop"
 
     [wallpaper.default]
-    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-7jgyre.jpg"
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-jelv1w.png"
 
     [wallpaper.last]
-    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-7jgyre.jpg"
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-jelv1w.png"
 
     [wallpaper.monitors.HDMI-A-1]
-    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-7jgyre.jpg"
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/wallhaven-jelv1w.png"
 
 [widget.active_window]
 display = "icon_only"
@@ -713,6 +720,7 @@ custom_label = "GPU"
 visualization = "gauge"
 
 [widget.taskbar]
+group_by_workspace = true
 show_window_title = true
 workspace_group_inactive_border_color = "secondary"
 workspace_label_placement = "inside"
