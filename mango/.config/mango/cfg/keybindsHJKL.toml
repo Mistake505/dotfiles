@@ -149,7 +149,7 @@
 "SUPER+btn_right" = "moveresize, curresize"
 
 [gesturebind.default]
-"none+right+3" = "focusdir,right"
-"none+left+3" = "focusdir,left"
+"none+right+3" = "overcircle, prev"
+"none+left+3" = "overcircle, next"
 "none+right+4" = "viewtoleft"
 "none+left+4" = "viewtoright"

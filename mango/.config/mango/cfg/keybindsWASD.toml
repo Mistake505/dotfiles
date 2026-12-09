@@ -11,7 +11,7 @@
 # "SUPER+x" = "spawn, zed"
 
 "SUPER+q" = "killclient"
-
+"SUPER+SHIFT+ESCAPE" = "quit"
 # Noctalia specific keybinds.
 "SUPER+space"   = "spawn, noctalia msg panel-toggle launcher"
 # "SUPER+s"       = "spawn, noctalia msg panel-toggle control-center"
@@ -149,7 +149,7 @@
 "SUPER+btn_right" = "moveresize, curresize"
 
 [gesturebind.default]
-"none+right+3" = "focusdir,right"
-"none+left+3" = "focusdir,left"
+"none+right+3" = "switcher, all_prev"
+"none+left+3" = "switcher, all_next"
 "none+right+4" = "viewtoleft"
 "none+left+4" = "viewtoright"
