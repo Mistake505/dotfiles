@@ -1,150 +1,292 @@
 [backdrop]
 enabled = true
 
-[bar.default]
-background_opacity = 0.79999998211860657
-border = "primary"
-border_width = 1.0
-capsule = true
-capsule_border = "outline_variant"
-capsule_opacity = 0.79999998211860657
-capsule_radius = 0
-center = [ "cat", "workspaces" ]
-concave_edge_corners = false
-enabled = false
-margin_ends = 0
-radius = 0
-start = [ "launcher", "wallpaper", "media", "btn_2" ]
+[bar]
+order = [ "default", "default_taskbar", "caelaeass", "system_stats" ]
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "outline_variant"
+    [bar.caelaeass]
+    background_opacity = 0.79999998211860657
+    border = "primary"
     border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g1"
-    members = [ "clipboard", "network", "bluetooth", "volume", "brightness", "battery" ]
-    opacity = 0.80000001192092896
-    padding = 6.0
-    radius = 0.0
+    capsule = true
+    capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
+    capsule_radius = 0
+    center = [ "active_window", "group:g3" ]
+    enabled = false
+    end = [ "group:g5", "group:g2", "group:g4" ]
+    margin_ends = 0
+    position = "left"
+    radius = 0
+    reserve_space = true
+    scale = 1.2500000111758709
+    shadow = false
+    smart_auto_hide = false
+    start = [ "launcher", "group:g1" ]
+    thickness = 60
 
-    [[bar.default.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "outline_variant"
+        [[bar.caelaeass.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "taskbar" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.caelaeass.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "control-center" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.caelaeass.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "tertiary"
+        border_width = 1.0
+        enabled = true
+        fill = "tertiary_container"
+        foreground = "on_tertiary_container"
+        id = "g3"
+        members = [ "cat_6" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.caelaeass.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "error"
+        border_width = 1.0
+        enabled = true
+        fill = "error_container"
+        foreground = "on_error_container"
+        id = "g4"
+        members = [ "session" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.caelaeass.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g5"
+        members = [ "media", "tray", "notifications", "clock" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+    [bar.default]
+    background_opacity = 0.79999998211860657
+    border = "primary"
     border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g2"
-    members = [ "clock", "date" ]
-    opacity = 0.80000001192092896
-    padding = 6.0
-    radius = 0.0
-    widget_spacing = 8
+    capsule = true
+    capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
+    capsule_radius = 0
+    center = [ "cat_11", "workspaces" ]
+    enabled = false
+    end = [ "group:g3", "group:g4", "session" ]
+    margin_edge = 0
+    margin_ends = 0
+    radius = 0
+    start = [ "launcher", "wallpaper", "media", "btn_2" ]
 
-[bar.default_sysmon]
-background_opacity = 0.79999998211860657
-capsule_opacity = 0.79999998211860657
-enabled = false
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "clipboard", "network", "bluetooth", "volume", "brightness", "battery" ]
+        opacity = 0.80000001192092896
+        padding = 6.0
+        radius = 0.0
 
-[bar.default_sysmon_taskbar]
-enabled = false
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "clock", "date" ]
+        opacity = 0.80000001192092896
+        padding = 6.0
+        radius = 0.0
+        widget_spacing = 8
 
-[bar.default_taskbar]
-background_opacity = 0.79999998211860657
-border = "primary"
-border_width = 1.0
-capsule = true
-capsule_border = "outline_variant"
-capsule_opacity = 0.79999998211860657
-capsule_radius = 0
-center = [ "cat_2", "taskbar" ]
-end = [ "group:g2", "eyecare_widget_4", "tray", "notifications", "group:g1", "session" ]
-margin_ends = 0
-radius = 0
-start = [ "launcher", "wallpaper", "media" ]
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [ "clock", "seperater", "date" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
 
-    [[bar.default_taskbar.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "outline_variant"
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g4"
+        members = [
+            "tray",
+            "notifications",
+            "clipboard",
+            "network",
+            "bluetooth",
+            "volume",
+            "brightness",
+            "battery",
+            "control-center"
+        ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+    [bar.default_taskbar]
+    background_opacity = 0.79999998211860657
+    border = "primary"
     border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g1"
-    members = [ "bar_4", "clipboard", "network", "bluetooth", "volume", "brightness", "battery" ]
-    opacity = 0.80000001192092896
-    padding = 6.0
-    radius = 0.0
+    capsule = true
+    capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
+    capsule_radius = 0
+    center = [ "cat_12", "taskbar" ]
+    end = [ "group:g4", "group:g3", "session" ]
+    margin_edge = 0
+    margin_ends = 0
+    radius = 0
+    start = [ "launcher", "wallpaper", "media" ]
 
-    [[bar.default_taskbar.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "outline_variant"
+        [[bar.default_taskbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "clipboard", "network", "bluetooth", "volume", "brightness", "battery" ]
+        opacity = 0.80000001192092896
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.default_taskbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g2"
+        members = [ "clock", "seperater", "date" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.default_taskbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g3"
+        members = [
+            "tray",
+            "notifications",
+            "clipboard",
+            "network",
+            "bluetooth",
+            "volume",
+            "brightness",
+            "battery",
+            "control-center"
+        ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+        [[bar.default_taskbar.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g4"
+        members = [ "clock", "seperater", "date" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
+
+    [bar.system_stats]
+    background_opacity = 0.79999998211860657
+    border = "primary"
     border_width = 1.0
+    capsule = true
+    capsule_border = "outline_variant"
+    capsule_opacity = 0.79999998211860657
+    capsule_radius = 0
+    center = [ "cpu", "sysmon", "ram", "temp", "group:g1" ]
     enabled = true
-    fill = "surface_container"
-    id = "g2"
-    members = [ "clock", "date" ]
-    opacity = 0.80000001192092896
-    padding = 6.0
-    radius = 0.0
-    widget_spacing = 6
-
-[bar.sysmon_stats]
-border = "primary"
-border_width = 1.0
-capsule = true
-capsule_border = "outline_variant"
-capsule_radius = 0
-center = [ "cat_10", "cpu", "sysmon", "ram", "temp", "group:g2" ]
-concave_edge_corners = false
-end = []
-margin_ends = "16%"
-position = "right"
-radius = 0
-reserve_space = false
-scale = 1.2500000111758709
-smart_auto_hide = true
-start = []
-thickness = 119
-
-    [bar.sysmon_stats.monitor.eDP-1]
-    capsule_opacity = 0.99999997764825821
-    margin_ends = "16%"
+    end = []
+    margin_ends = "19%"
+    position = "right"
+    radius = 0
+    reserve_space = false
+    scale = 1.2500000111758709
     smart_auto_hide = true
+    start = []
     thickness = 120
 
-    [[bar.sysmon_stats.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "outline_variant"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g1"
-    members = [ "network_rx", "network_tx" ]
-    opacity = 0.80000001192092896
-    padding = 6.0
-    radius = 0.0
-
-    [[bar.sysmon_stats.capsule_group]]
-    accordion = false
-    accordion_direction = "end"
-    border = "outline_variant"
-    border_width = 1.0
-    enabled = true
-    fill = "surface_container"
-    id = "g2"
-    members = [ "network_rx", "network_tx" ]
-    opacity = 1.0
-    padding = 6.0
-    radius = 0.0
+        [[bar.system_stats.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = "outline_variant"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "network_rx", "network_tx" ]
+        opacity = 0.79999995231628418
+        padding = 6.0
+        radius = 0.0
 
 [control_center]
 sidebar = "full"
 sidebar_section = "none"
+
+    [control_center.media]
+    show_visualizer = false
 
 [dock]
 background_opacity = 0.79999998211860657
@@ -153,19 +295,20 @@ border_width = 1.0
 launcher_custom_image = "/home/ckjos/nixos-artwork/logo/nix-snowflake-white.svg"
 launcher_custom_image_colorize = true
 launcher_position = "start"
+pinned = [ "librewolf", "dev.noctalia.luciole", "dev.zed.Zed", "equibop" ]
 radius = 0
 reserve_space = false
 shadow = false
 show_dots = true
 smart_auto_hide = true
 
-    [dock.monitor.eDP-1]
-    background_opacity = 0.99999997764825821
+[hot_corners]
+enabled = true
 
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
-widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
+widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
 
     [lockscreen_widgets.grid]
     cell_size = 16
@@ -201,62 +344,53 @@ widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@eDP-1" ]
         show_unlock_hint = true
         show_weather = true
 
-    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
-    box_height = 196.0
-    box_width = 810.0
-    cx = 800.000244140625
-    cy = 748.33319091796875
-    output = "eDP-1"
-    placement_height = 900.0
-    placement_width = 1600.0
-    rotation = 0.0
-    type = "login_box"
-
-        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
-        background_color = "surface_container"
-        background_opacity = 0.88
-        background_radius = 12.0
-        center_password_text = false
-        input_opacity = 1.0
-        input_radius = 6.0
-        layout = "regular"
-        show_caps_lock = true
-        show_keyboard_layout = true
-        show_login_button = true
-        show_media = true
-        show_media_controls = true
-        show_password_reveal = true
-        show_session_buttons = true
-        show_unlock_hint = true
-        show_weather = true
-
 [notification]
-background_opacity = 0.79999998211860657
+border_color = "primary"
+border_width = 1.0
 
 [osd]
-background_opacity = 0.79999998211860657
 border_color = "primary"
+border_width = 1.0
+
+[plugin_settings."dotnetrob/cat"]
+panel_placement = "floating"
+
+[plugin_settings."ezequiel/mango_layouts"]
+list_mode = true
+panel_open_near_click = true
+panel_position = "auto"
+
+[plugin_settings."noctalia/timer"]
+panel_placement = "floating"
+
+[plugin_settings."noctalia/wallhaven"]
+browser_placement = "floating"
+download_dir = "/home/ckjos/Pictures/Wallpapers/wallhaven/Abstract"
 
 [plugins]
+auto_update = "all"
 enabled = [
     "dotnetrob/cat",
-    "apex077/eyecare",
     "ezequiel/mango_layouts",
+    "apex077/eyecare",
     "noctalia/timer",
     "ishan0121/wallpaper-deck",
-    "ashmitw/wallpaper-station"
+    "ashmitw/wallpaper-station",
+    "noctalia/wallhaven",
+    "lowcache/dropkitty"
 ]
 
 [shell]
+avatar_path = "/home/ckjos/Desktop/cat.jpg"
+circular_avatar = false
 corner_radius_scale = 0.0
 font_family = "Maple Mono NF"
 niri_overview_close_on_launch_enabled = true
 niri_overview_type_to_launch_enabled = true
 polkit_agent = true
-screen_time_enabled = true
+popup_shadows = false
 
     [shell.launcher]
-    pinned = [ "librewolf", "dev.zed.Zed", "equibop", "kitty" ]
     show_app_actions = true
     width = 720
 
@@ -266,21 +400,29 @@ screen_time_enabled = true
         [shell.launcher.providers.session]
         global = true
 
+        [shell.launcher.providers.wallpaper]
+        global = false
+
         [shell.launcher.providers.windows]
         global = true
 
     [shell.panel]
     border_color = "primary"
+    border_width = 1.0
     control_center_placement = "floating"
     open_near_click_control_center = true
+    open_near_click_launcher = true
     open_near_click_session = true
     session_placement = "floating"
+    shadow = false
     transparency_mode = "soft"
     wallpaper_placement = "floating"
 
     [shell.screenshot]
     annotate = true
     confirm_region = true
+    copy_on_close = true
+    directory = "/home/ckjos/Pictures/Screenshots"
     remember_last_region = true
     skip_annotate_on_copy_save = true
 
@@ -288,32 +430,42 @@ screen_time_enabled = true
     grid = true
 
 [theme]
-builtin = "Catppuccin"
-community_palette = "Catppuccin Mocha Mauve-Lavender"
+builtin = "Rosé Pine"
+community_palette = "Catppuccin Macchiato Sapphire"
+custom_palette = "custom"
 mode = "dark"
 source = "community"
-wallpaper_scheme = "m3-tonal-spot"
+wallpaper_scheme = "vibrant"
 
     [theme.templates]
-    builtin_ids = [ "alacritty", "btop", "cava", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "mango", "niri", "umbriel" ]
+    builtin_ids = [
+        "alacritty",
+        "btop",
+        "cava",
+        "gtk3",
+        "gtk4",
+        "hyprland",
+        "kcolorscheme",
+        "kitty",
+        "labwc",
+        "mango",
+        "niri",
+        "sway",
+        "umbriel"
+    ]
     community_ids = [
-        "supersonic",
         "pywalfox",
         "discord",
+        "blender",
         "gimp",
-        "inkscape",
+        "lazyvim",
         "zed",
-        "heroiclauncher",
         "prismlauncher",
-        "steam",
         "obs",
-        "thunderbird",
-        "zellij",
-        "papirus-icons",
         "bat",
+        "eza",
         "fzf",
         "lazygit",
-        "starship",
         "tmux",
         "yazi"
     ]
@@ -322,19 +474,36 @@ wallpaper_scheme = "m3-tonal-spot"
         input_path = "~/.config/noctalia/templates/luciole.toml"
         output_path = "~/.config/luciole/colors.toml"
 
-[wallpaper.default]
-path = "/home/ckjos/Pictures/Wallpapers/wallhaven/comet.png"
+[wallpaper]
+fill_mode = "crop"
 
-[wallpaper.last]
-path = "/home/ckjos/Pictures/Wallpapers/wallhaven/comet.png"
+    [wallpaper.default]
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/Abstract/wallhaven-vp3gv3.jpg"
 
-[wallpaper.monitors.eDP-1]
-path = "/home/ckjos/Pictures/Wallpapers/wallhaven/comet.png"
+    [wallpaper.last]
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/Abstract/wallhaven-vp3gv3.jpg"
 
-[widget.audio_visualizer]
-centered = false
-color_2 = "secondary"
-mirrored = false
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/ckjos/Pictures/Wallpapers/wallhaven/Abstract/wallhaven-vp3gv3.jpg"
+
+[widget.active_window]
+display = "icon_only"
+
+[widget.bar]
+show_idle_on_horizontal = false
+type = "noctalia/timer:bar"
+
+[widget.bar_2]
+show_idle_on_horizontal = false
+type = "noctalia/timer:bar"
+
+[widget.bar_3]
+show_idle_on_horizontal = false
+type = "noctalia/timer:bar"
+
+[widget.bar_4]
+show_idle_on_horizontal = false
+type = "noctalia/timer:bar"
 
 [widget.btn]
 show_text = true
@@ -345,14 +514,57 @@ show_text = true
 type = "ezequiel/mango_layouts:btn"
 
 [widget.cat]
-show_cpu_percent = true
+cat_color = "on_primary_container"
 type = "dotnetrob/cat:cat"
 
 [widget.cat_10]
 type = "dotnetrob/cat:cat"
 
-[widget.cat_2]
+[widget.cat_11]
 show_cpu_percent = true
+type = "dotnetrob/cat:cat"
+
+[widget.cat_12]
+show_cpu_percent = true
+type = "dotnetrob/cat:cat"
+
+[widget.cat_2]
+cat_size = 23
+type = "dotnetrob/cat:cat"
+
+[widget.cat_3]
+capsule_border = "primary"
+capsule_fill = "primary_container"
+cat_color = "on_primary_container"
+cat_color_mode = "custom"
+type = "dotnetrob/cat:cat"
+
+[widget.cat_4]
+capsule_border = "primary"
+capsule_fill = "primary_container"
+cat_color = "on_primary_container"
+cat_color_mode = "custom"
+type = "dotnetrob/cat:cat"
+
+[widget.cat_5]
+cat_color = "on_tertiary_container"
+show_cpu_percent = true
+type = "dotnetrob/cat:cat"
+
+[widget.cat_6]
+cat_color = "on_tertiary_container"
+cat_color_mode = "custom"
+show_cpu_percent = true
+type = "dotnetrob/cat:cat"
+
+[widget.cat_7]
+type = "dotnetrob/cat:cat"
+
+[widget.cat_8]
+show_cpu_percent = true
+type = "dotnetrob/cat:cat"
+
+[widget.cat_9]
 type = "dotnetrob/cat:cat"
 
 [widget.clock]
@@ -361,29 +573,86 @@ format = "{:%I:%M %p}"
 [widget.cpu]
 custom_image = "/home/ckjos/Downloads/Intel_logo_(2006-2020).svg"
 custom_image_colorize = true
+custom_label = "CPU"
+label_min_width = 3
 show_cpu_cores = true
 visualization = "gauge"
 
-[widget.eyecare_widget_4]
+[widget.date]
+font_scale = 1.02
+scale = 1.05
+
+[widget.eyecare-widget]
 enabled = false
+type = "apex077/eyecare:eyecare-widget"
+
+[widget.eyecare_widget_2]
+type = "apex077/eyecare:eyecare-widget"
+
+[widget.eyecare_widget_3]
+type = "apex077/eyecare:eyecare-widget"
+
+[widget.eyecare_widget_4]
+type = "apex077/eyecare:eyecare-widget"
 
 [widget.launcher]
 custom_image = "/home/ckjos/nixos-artwork/logo/nix-snowflake-white.svg"
 custom_image_colorize = true
 
+[widget.media]
+hide_when_no_media = true
+title_scroll = "on_hover"
+
 [widget.network]
 show_label = false
+
+[widget.network_rx]
+visualization = "gauge"
+
+[widget.network_tx]
+visualization = "gauge"
+
+[widget.ram]
+custom_label = "RAM"
+font_scale = 0.98999999999999999
+visualization = "gauge"
+
+[widget.seperater]
+text = "|"
+type = "text"
+
+[widget.session]
+capsule_border = "error"
+capsule_fill = "error_container"
+capsule_opacity = 0.55000000000000004
+color = "on_error_container"
+scale = 0.90000000000000013
 
 [widget.sysmon]
 custom_image = "/home/ckjos/Downloads/nvidia-svgrepo-com.svg"
 custom_image_colorize = true
+custom_label = "GPU"
 stat = "gpu_usage"
+visualization = "gauge"
 
 [widget.taskbar]
 anchor = true
 group_by_workspace = true
+show_window_title = true
 workspace_group_inactive_border_color = "secondary"
 workspace_label_placement = "inside"
+
+[widget.temp]
+custom_label = "Temp"
+visualization = "gauge"
+
+[widget.tray]
+detached_panel = true
+drawer = true
+hide_passive = false
+
+[widget.volume]
+show_label = false
 
 [widget.workspaces]
 anchor = true
