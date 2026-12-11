@@ -69,6 +69,19 @@
 "SUPER+SHIFT+Left"  = "exchange_client, left"
 "SUPER+SHIFT+Right" = "exchange_client, right"
 
+
+# Swap window
+"SUPER+CTRL+A"           = "viewtoleft"
+"SUPER+CTRL+D"           = "viewtoright"
+"SUPER+CTRL+Left"        = "viewtoleft"
+"SUPER+CTRL+Right"       = "viewtoright"
+
+# Swap window
+"SUPER+CTRL+SHIFT+A"     = "tagtoleft"
+"SUPER+CTRL+SHIFT+D"     = "tagtoright"
+"SUPER+CTRL+SHIFT+Left"  = "tagtoleft"
+"SUPER+CTRL+SHIFT+Right" = "tagtoright"
+
 # Switch window status
 "SUPER+g"       = "toggleglobal"
 "SUPER+t"       = "togglefloating"
@@ -115,13 +128,6 @@
 "SUPER+SHIFT+7" = "tag, 7, 0"
 "SUPER+SHIFT+8" = "tag, 8, 0"
 "SUPER+SHIFT+9" = "tag, 9, 0"
-
-# Switch between monitors
-"SUPER+ALT+Left"  = "focusmon, left"
-"SUPER+ALT+Right" = "focusmon, right"
-# Move window to another monitor
-"SUPER+CTRL+Left"  = "tagmon, left"
-"SUPER+CTRL+Right" = "tagmon, right"
 
 # Gaps
 # "SUPER+SHIFT+X" = "incgaps, 1"
