@@ -140,10 +140,10 @@
 # "CTRL+SHIFT+Left"  = "movewin, -50,+0"
 # "CTRL+SHIFT+Right" = "movewin, +50,+0"
 # Resizewin
-"SUPER+minus"    = "resizewin, +0, -50"
-"SUPER+plus"  = "resizewin, +0, +50"
-"SUPER+SHIFT+minus"  = "resizewin, -50, +0"
-"SUPER+SHIFT+plus" = "resizewin, +50, +0"
+"SUPER+MINUS"       = "resizewin, -50, 0"
+"SUPER+PLUS"        = "resizewin, +50, 0"
+"SUPER+SHIFT+MINUS" = "resizewin, 0, -50"
+"SUPER+SHIFT+PLUS"  = "resizewin, 0, +50"
 
 # Mouse Button Bindings.
 # btn_left and btn_right can't bind none mod key
@@ -153,6 +153,25 @@
 "SUPER+btn_left" = "moveresize, curmove"
 # "btn_middle" = "togglemaximizescreen, 0"
 "SUPER+btn_right" = "moveresize, curresize"
+
+[axisbind.default]
+"SUPER+LEFT"             = "focusdir, left"
+"SUPER+RIGHT"            = "focusdir, right"
+
+"SUPER+SHIFT+LEFT"       = "exchange_client, left"
+"SUPER+SHIFT+RIGHT"      = "exchange_client, right"
+
+"SUPER+UP"         = "viewtoleft"
+"SUPER+DOWN"       = "viewtoright"
+"SUPER+SHIFT+UP"   = "tagtoleft"
+"SUPER+SHIFT+DOWN" = "tagtoright"
+
+"SUPER+CTRL+LEFT"        = "viewtoleft"
+"SUPER+CTRL+RIGHT"       = "viewtoright"
+
+"SUPER+CTRL+SHIFT+LEFT"  = "tagtoleft"
+"SUPER+CTRL+SHIFT+RIGHT" = "tagtoright"
+
 
 [gesturebind.default]
 "none+right+3" = "switcher, all_prev"
